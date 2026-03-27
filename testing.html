@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Mentor | Social links profile</title>
+    
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+            align-items: center;
+            background-color: black;
+            font-family: Arial, sans-serif;
+        }
+
+        .profile {
+            width: 300px;
+            background-color: rgb(33, 32, 32);
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+        }
+        
+        img {
+            height: 70px;
+            width: 70px;
+            border-radius: 50%;
+            object-fit: fill;
+            margin-bottom: 20px; /* Added margin for space below the image */
+        }
+        
+        .p1 {
+            font-size: 20px;
+            color: white;
+            font-weight: bold;
+            margin-bottom: 5px; /* Added margin for spacing */
+        }
+        
+        .p2 {
+            font-size: 12px;
+            color: yellow;
+            margin-bottom: 20px; /* Added margin for spacing */
+        }
+        
+        .p3 {
+            font-style: normal;
+            font-size: 10px;
+            color: white;
+            margin-bottom: 20px; /* Added margin for spacing */
+        }
+        
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+            width: 100%;
+        }
+
+        .btn {
+            width: 80%;
+            height: 40px;
+            background-color: rgb(67, 64, 64);
+            color: white;
+            font-size: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        
+        .btn:hover {
+            background-color: yellow;
+            color: black;
+        }
+
+        .attribution { 
+            position: fixed;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 12px; 
+            color: hsl(228, 45%, 44%);
+        }
+    </style>
+</head>
+<body>
+    <div class="profile">
+        <img src="./assets/images/avatar-jessica.jpeg" alt="photo of jessica">
+        <p class="p1">Jessica Randall</p>
+        <p class="p2">London, United Kingdom</p>
+        <p class="p3">"Front-end developer and avid reader."</p>
+
+        <div class="button-container">
+            <button class="btn">Github</button>
+            <button class="btn">Frontend Mentor</button>
+            <button class="btn">Linkedln</button>
+            <button class="btn">Twitter</button>
+            <button class="btn">Instagram</button>
+        </div>
+    </div>
+</body>
+</html>
